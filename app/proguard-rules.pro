@@ -1,0 +1,2 @@
+-keep class com.waqeup.app.data.** { *; }
+-keepattributes *Annotation*
